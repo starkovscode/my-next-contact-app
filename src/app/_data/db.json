@@ -1,0 +1,30 @@
+{
+  "contacts": [
+    {
+      "id": "2",
+      "name": "Mark Dan",
+      "email": "user2@gmail.com",
+      "userId": "1"
+    },
+    {
+      "name": "Michael Starkov updated",
+      "email": "starkov@gmail.com",
+      "userId": "1",
+      "id": "b162"
+    },
+    {
+      "id": "f337",
+      "name": "Test",
+      "email": "test@gmail.com",
+      "userId": "1"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "user1",
+      "password": "123456",
+      "email": "user1@gmail.com"
+    }
+  ]
+}
